@@ -10,9 +10,8 @@ Coding, open source, ⚽ & always exploring.
 
 
 **What I do**  
-- Play with the chat completions.
-- Backend development and application.  
-- Write open dev docs and open source. 
+- AI agents, API and the infrastructure around them.
+- Building useful things. 
 
 
 **More**
@@ -20,7 +19,7 @@ Coding, open source, ⚽ & always exploring.
 - Play football as Salah No.11 at Beijing Erhe Kai or Mianyang XinMiao.
 - Dota2.   
 
-All in on agents now, feel free to reach me and say hi! 
+Feel free to reach me and say hi! 
 
 <!--
 **tomsun28/tomsun28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
