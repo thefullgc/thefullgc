@@ -3,7 +3,7 @@
 Coding, open source, ⚽ & always exploring.
 
 **About Me**  
-- Ex-Z.ai | Now at a new lab, ASF Member, Apache HertzBeat PMC Chair.
+- Ex-Z.ai | now at ..., ASF Member, Apache HertzBeat PMC Chair.
 - Mentor for Google Summer of Code (GSOC), Open Source Summer (OSPP) and GLCC's projects.  
 - Founder of multiple open-source projects. Dromara member.
 - Worked +1, Startup +1, Full-time dad +1, Bili up +1.  
